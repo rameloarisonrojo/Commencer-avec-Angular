@@ -1,0 +1,14 @@
+<div style="text-align:center; font-family: sans-serif;">
+  <h1>📚 Ma Bibliothèque Full-Stack</h1>
+  <p>Données récupérées depuis Spring Boot + H2</p>
+
+  <div *ngIf="livres.length === 0">Chargement des livres... (Vérifiez si l'API Java tourne !)</div>
+
+  <ul style="list-style: none; padding: 0;">
+    <li *ngFor="let livre of livres" style="margin: 10px; padding: 10px; border: 1px solid #ccc; border-radius: 8px; display: inline-block; width: 250px;">
+      <h3>{{ livre.titre }}</h3>
+      <p>Auteur : <strong>{{ livre.auteur }}</strong></p>
+      <small>Année : {{ livre.anneePublication }}</small>
+    </li>
+  </ul>
+</div>
